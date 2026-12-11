@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kdp-description-formatter"
+version = "1.0.0"
+description = "Local-first Python CLI that formats KDP book descriptions into Amazon-compatible HTML."
+requires-python = ">=3.8"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Asdale Dynamics, LLC"}]
+
+[project.scripts]
+kdp-fmt = "kdp_fmt.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["kdp_fmt*"]

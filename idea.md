@@ -1,0 +1,6 @@
+Problem: Indie authors publishing on Amazon KDP paste raw plain text into the book description field, but Amazon renders it as a wall of text with no bold, bullets, or line breaks on the product page, which hurts conversions. Real example: a romance author's blurb "Gripping. Fast-paced. Unputdownable. A second-chance romance you won't forget." renders as one unbroken paragraph instead of scannable, formatted copy.
+Who: Self-published indie authors using KDP (ebook and print), including nurse-turned-AI-author Dylan Asdale of Asdale Dynamics, LLC, publishing The Massive AI Manual.
+Today: They either hand-write HTML tags and guess what Amazon accepts, or pay formatters on Fiverr/Upwork $25-50 per blurb, and invalid tags that Amazon strips go unnoticed until the book is live.
+Alternatives: (1) Kindlepreneur's free HTML description generator - web-only, requires internet, no local save, not CLI/scriptable; (2) Reedsy book description generator - focused on blurb copywriting, not KDP HTML formatting, no local .html output.
+Why this wins: Zero-config local Python CLI that works offline, converts plain text with simple markup into KDP-valid HTML (bold, bullets, line breaks, paragraphs), saves a local .html file, needs no account or API key, and is covered by automated tests.
+VERDICT: BUILD
