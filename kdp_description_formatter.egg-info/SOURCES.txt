@@ -1,0 +1,13 @@
+LICENSE
+README.md
+pyproject.toml
+kdp_description_formatter.egg-info/PKG-INFO
+kdp_description_formatter.egg-info/SOURCES.txt
+kdp_description_formatter.egg-info/dependency_links.txt
+kdp_description_formatter.egg-info/entry_points.txt
+kdp_description_formatter.egg-info/top_level.txt
+kdp_fmt/__init__.py
+kdp_fmt/__main__.py
+kdp_fmt/cli.py
+kdp_fmt/formatter.py
+tests/test_formatter.py
